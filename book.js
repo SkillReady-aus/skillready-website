@@ -108,7 +108,7 @@
       onCancel: function () { err('payErr', 'Payment cancelled. Nothing was charged. You can try again.'); },
       onError: function () { err('payErr', 'PayPal had a problem. Nothing was charged. Please try again.'); },
     });
-    buttons.render('#paypal');
+    buttons.render('#paypal-buttons'); // not id="paypal": that becomes window.paypal and breaks PayPal's script
   }
 
   call('GET', '/courses').then(function (r) {

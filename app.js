@@ -1,6 +1,6 @@
 (function(){
   // Optional form service endpoint (e.g. Formspree). Leave empty to use the email fallback.
-  var FORM_ENDPOINT=''; // set to the Cloudflare Worker URL once SkillReady email is set up
+  var FORM_ENDPOINT='https://live.skillready.com.au/api/public/enquiry'; // Live: makes a Lead (source website) and emails info@
   var t=document.querySelector('.nav__toggle'),l=document.getElementById('navlinks');
   if(t&&l){
     t.addEventListener('click',function(){var o=l.classList.toggle('open');t.setAttribute('aria-expanded',o)});
@@ -27,7 +27,7 @@
       if(FORM_ENDPOINT){
         var b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Sending...';
         fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-          .then(function(r){if(!r.ok)throw 0;location.href='./thanks.html'})
+          .then(function(r){if(!r.ok)throw 0;b.textContent='Send enquiry';b.disabled=false;f.reset();ok.innerHTML='<strong>Thanks, we\u2019ve received your enquiry.</strong><span>We\u2019ll be in touch soon. If it\u2019s urgent, call 0436 377 883.</span>';ok.hidden=false})
           .catch(function(){b.disabled=false;b.textContent='Send enquiry';mailto(data)});
         return;
       }

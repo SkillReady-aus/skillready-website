@@ -294,6 +294,7 @@ p{margin:0 0 1em}
 .cols>div>p{color:#d8d2c7}
 .panel{position:sticky;top:88px}
 .panel .btn{margin-top:1rem;width:100%}
+.panel .btn+.btn{margin-top:.6rem}
 @media (max-width:900px){.panel{position:static}}
 .steps{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
 .steps--compact,.steps--3{grid-template-columns:repeat(3,1fr)}

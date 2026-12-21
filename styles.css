@@ -465,4 +465,4 @@ p{margin:0 0 1em}
 .tldr__k{margin:0 0 .35rem;font-family:'Poppins',sans-serif;font-weight:800;letter-spacing:.08em;font-size:var(--fs-xs);color:var(--amber)}
 .tldr ul{margin:0;padding:0;list-style:none;display:grid;gap:.45rem}
 .tldr li{color:var(--text);font-size:1rem;line-height:1.5}
-.tldr b{color:#fff}
+.tldr b{color:var(--amber)}

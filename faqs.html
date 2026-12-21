@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./styles.css?v=9445e2f9">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -42,10 +42,6 @@
     {
      "@type": "Country",
      "name": "Australia"
-    },
-    {
-     "@type": "State",
-     "name": "Western Australia"
     }
    ],
    "address": {
@@ -208,7 +204,7 @@
       <ul class="contact">
         <li><span>Phone</span><a href="tel:+61436377883">0436 377 883</a></li>
         <li><span>Email</span><a href="mailto:info@skillready.com.au">info@skillready.com.au</a></li>
-        <li><span>Where</span>Perth, on site across WA, and anywhere in Australia for groups</li>
+        <li><span>Where</span>Australia wide: online, at your site, or at a venue near you</li>
       </ul>
     </div>
     <form class="form" id="enquiryForm" novalidate>
@@ -216,7 +212,8 @@
       <label>Email<input name="email" type="email" required autocomplete="email"></label>
       <div class="row"><label>What do you need?<select name="option" id="optionSelect"><option>Ticket through RPL</option><option>On-site training</option><option>Verification of competency (VOC)</option><option>S26 Statutory Supervisor</option><option>ICAM incident investigation</option><option>G189 mining supervisor</option><option>Cert IV Civil Construction (Supervision)</option><option>Minesite Ready</option><option>Replace a card</option><option>Something else</option></select></label>
         <label>Number of people<input name="people" type="number" min="1" value="1"></label></div>
-      <div class="row"><label>Your location<input name="location" placeholder="e.g. Perth, Kalgoorlie, Karratha" autocomplete="address-level2"></label>
+      <div class="tpick" id="tpick"><span class="tpick__l" id="tpickL">Which tickets? Tick all that apply</span><button type="button" class="tpick__btn" id="tpickBtn" aria-haspopup="true" aria-expanded="false" aria-labelledby="tpickL tpickBtn"><span id="tpickTxt">Choose tickets</span></button><div class="tpick__panel" id="tpickPanel" hidden><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIMPO320F" data-name="Excavator"><span>Excavator</span><small>RIIMPO320F / RIIMPO320</small></label><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIMPO321F" data-name="Front End Loader"><span>Front End Loader</span><small>RIIMPO321F / RIIMPO321</small></label><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIMPO323E" data-name="Dozer"><span>Dozer</span><small>RIIMPO323E / RIIMPO323</small></label><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIMPO324F" data-name="Grader"><span>Grader</span><small>RIIMPO324F / RIIMPO324</small></label><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIMPO325E" data-name="Scraper"><span>Scraper</span><small>RIIMPO325E / RIIMPO325</small></label><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIMPO318F" data-name="Skid Steer"><span>Skid Steer</span><small>RIIMPO318F / RIIMPO318</small></label><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIMPO317F" data-name="Roller"><span>Roller</span><small>RIIMPO317F / RIIMPO317</small></label><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIMPO338E" data-name="Rigid Haul Truck"><span>Rigid Haul Truck</span><small>RIIMPO338E / RIIMPO338</small></label><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIMPO337E" data-name="Articulated Haul Truck"><span>Articulated Haul Truck</span><small>RIIMPO337E / RIIMPO337</small></label><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIMPO206D" data-name="Water Truck"><span>Water Truck</span><small>RIIMPO206D</small></label><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIVEH305F" data-name="Four Wheel Drive"><span>Four Wheel Drive</span><small>RIIVEH305F</small></label><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIHAN309F" data-name="Telehandler"><span>Telehandler</span><small>RIIHAN309F</small></label><label class="tpick__row"><input type="checkbox" name="tickets" value="RIIHAN311F" data-name="Integrated Tool Carrier"><span>Integrated Tool Carrier</span><small>RIIHAN311F</small></label><button type="button" class="btn btn--sm tpick__done" id="tpickDone">Done</button></div></div>
+      <div class="row"><label>Your location<input name="location" placeholder="e.g. Kalgoorlie, Mackay, Newcastle" autocomplete="address-level2"></label>
         <label>Company (optional)<input name="company" autocomplete="organization"></label></div>
       <label>Your experience or message<textarea name="message" rows="4" placeholder="Machines you have operated and for how long, or the course and dates you need"></textarea></label>
       <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -231,11 +228,11 @@
   <div class="wrap foot__grid">
     <div class="foot__about">
       <a href="/" class="brand brand--sr brand--foot" aria-label="Skill Ready Training home"><span class="brand__g">SKILL READY</span><span class="brand__t">TRAINING</span></a>
-      <p>Nationally recognised construction and mining tickets through Recognition of Prior Learning (RPL), on-site machine operator training, verification of competency, and safety and supervisor courses. Perth based, training across Western Australia and Australia.</p>
+      <p>Nationally recognised construction and mining tickets through Recognition of Prior Learning (RPL), on-site machine operator training, verification of competency, and safety and supervisor courses. Training Australia wide.</p>
       <p class="foot__rto">Training and assessment are delivered on behalf of Tectra Australia Pty Ltd, <a href="https://training.gov.au/organisation/details/40889" target="_blank" rel="noopener">RTO 40889</a>. Statements of Attainment are issued by Tectra.</p>
       <p class="foot__contact"><a href="tel:+61436377883">0436 377 883</a> · <a href="mailto:info@skillready.com.au">info@skillready.com.au</a><br>ABN 35 168 903 855</p>
     </div>
-    <div><h3 class="foot__h">Tickets</h3><ul class="foot__links"><li><a href="/courses/riimpo320f-excavator">Excavator (RIIMPO320F)</a></li><li><a href="/courses/riimpo321f-front-end-loader">Front End Loader (RIIMPO321F)</a></li><li><a href="/courses/riimpo337e-articulated-haul-truck">Articulated Haul Truck (RIIMPO337E)</a></li><li><a href="/courses/riimpo338e-rigid-haul-truck">Rigid Haul Truck (RIIMPO338E)</a></li><li><a href="/courses/riimpo228e-dozer">Dozer (RIIMPO323E)</a></li><li><a href="/courses/riimpo324f-grader">Grader (RIIMPO324F)</a></li><li><a href="/courses/riimpo325e-scraper">Scraper (RIIMPO325E)</a></li><li><a href="/courses/riimpo318f-skid-steer">Skid Steer (RIIMPO318F)</a></li><li><a href="/courses/riiveh305f">Four Wheel Drive (RIIVEH305F)</a></li><li><a href="/courses/riihan309f-telehandler">Telehandler (RIIHAN309F)</a></li><li><a href="/courses/riihan311f-integrated-tool-carrier">Integrated Tool Carrier (RIIHAN311F)</a></li><li><a href="/courses/riimpo317f-roller">Roller (RIIMPO317F)</a></li><li><a href="/courses/riimpo206d-water-truck">Water Truck (RIIMPO206D)</a></li></ul></div>
+    <div><h3 class="foot__h">Tickets</h3><ul class="foot__links"><li><a href="/courses/riimpo320f-excavator">Excavator (RIIMPO320F / RIIMPO320)</a></li><li><a href="/courses/riimpo321f-front-end-loader">Front End Loader (RIIMPO321F / RIIMPO321)</a></li><li><a href="/courses/riimpo337e-articulated-haul-truck">Articulated Haul Truck (RIIMPO337E / RIIMPO337)</a></li><li><a href="/courses/riimpo338e-rigid-haul-truck">Rigid Haul Truck (RIIMPO338E / RIIMPO338)</a></li><li><a href="/courses/riimpo228e-dozer">Dozer (RIIMPO323E / RIIMPO323)</a></li><li><a href="/courses/riimpo324f-grader">Grader (RIIMPO324F / RIIMPO324)</a></li><li><a href="/courses/riimpo325e-scraper">Scraper (RIIMPO325E / RIIMPO325)</a></li><li><a href="/courses/riimpo318f-skid-steer">Skid Steer (RIIMPO318F / RIIMPO318)</a></li><li><a href="/courses/riiveh305f">Four Wheel Drive (RIIVEH305F)</a></li><li><a href="/courses/riihan309f-telehandler">Telehandler (RIIHAN309F)</a></li><li><a href="/courses/riihan311f-integrated-tool-carrier">Integrated Tool Carrier (RIIHAN311F)</a></li><li><a href="/courses/riimpo317f-roller">Roller (RIIMPO317F / RIIMPO317)</a></li><li><a href="/courses/riimpo206d-water-truck">Water Truck (RIIMPO206D)</a></li></ul></div>
     <div><h3 class="foot__h">Safety &amp; supervisor</h3><ul class="foot__links"><li><a href="/schedule-26-statutory-supervisor">S26 Statutory Supervisor</a></li><li><a href="/icam-incident-investigation">ICAM Incident Investigation</a></li><li><a href="/g189-mining-supervisor">G189 Mining Supervisor</a></li><li><a href="/cert-iv-civil-construction-supervision">Cert IV Civil Construction (Supervision)</a></li><li><a href="/safety-courses">All safety courses</a></li></ul>
       <h3 class="foot__h">Services</h3><ul class="foot__links"><li><a href="/on-site-training">On-site training</a></li><li><a href="/verification-of-competency">Verification of competency</a></li><li><a href="/minesite-ready">Minesite Ready</a></li><li><a href="/replace-card">Replace a card</a></li></ul></div>
     <div><h3 class="foot__h">Help</h3><ul class="foot__links"><li><a href="/what-is-rpl">What is RPL?</a></li><li><a href="/faqs">FAQs</a></li><li><a href="/articles">Articles</a></li><li><a href="/about-us">About us</a></li><li><a href="/contact-us">Contact us</a></li></ul></div>
@@ -243,6 +240,6 @@
   <div class="wrap foot__base">&copy; <span id="yr">2026</span> Skill Ready Training. All rights reserved.</div>
 </footer>
 <div class="mcta" aria-label="Quick contact"><a href="tel:+61436377883" class="btn btn--line">Call</a><a href="/contact-us" class="btn">Get your ticket</a></div>
-<script src="./app.js" defer></script>
+<script src="./app.js?v=28632252" defer></script>
 </body>
 </html>

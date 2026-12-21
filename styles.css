@@ -423,3 +423,23 @@ p{margin:0 0 1em}
 .cal__day--open:hover small,.cal__day.is-sel small{color:#000}
 .cal__day--full{border-color:#444;color:#777;cursor:not-allowed}.cal__day--full small{color:#777}
 @media (max-width:860px){.bk__grid{grid-template-columns:1fr}}
+
+/* Ticket picker on the enquiry form (own class names so it never affects the .tix/.tik ticket grid) */
+.tpick{position:relative;display:grid;gap:.4rem}
+.tpick[hidden]{display:none}
+.tpick__l{font-size:var(--fs-xs);font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.tpick__btn{display:flex;justify-content:space-between;align-items:center;gap:.6rem;width:100%;min-height:48px;padding:.75rem .85rem;border:1px solid #333;border-radius:8px;background:#0a0a0a;color:var(--text);font:inherit;font-size:var(--fs-base);text-align:left;cursor:pointer}
+.tpick__btn:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 3px rgba(254,189,87,.2)}
+.tpick__btn::after{content:"\25BE";opacity:.7}
+.tpick__btn[aria-expanded="true"]::after{content:"\25B4"}
+.tpick__panel{position:absolute;z-index:30;top:100%;left:0;right:0;margin-top:4px;max-height:360px;overflow:auto;padding:.4rem;border:1px solid #333;border-radius:8px;background:#141414;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+.form .tpick__row{display:grid;grid-template-columns:22px 1fr auto;align-items:center;gap:.7rem;min-height:44px;padding:.4rem .5rem;border-radius:6px;cursor:pointer;font-size:var(--fs-sm);font-weight:500;color:var(--text);text-transform:none;letter-spacing:0}
+.form .tpick__row:hover{background:#1f1f1f}
+.form .tpick__row input{width:20px;height:20px;padding:0;margin:0;accent-color:var(--amber)}
+.tpick__row small{font-size:var(--fs-xs);color:var(--muted);text-align:right;white-space:nowrap}
+.form .tpick__done{justify-self:stretch;width:100%;margin-top:.4rem}
+@media (max-width:520px){.form .tpick__row{grid-template-columns:22px 1fr}.tpick__row small{grid-column:2;text-align:left;margin-top:-.3rem}}
+
+/* PayPal box: PayPal's card form uses dark text, so give it a light panel to sit on */
+#paypal{background:#fff;border-radius:12px;padding:16px;margin-top:12px;color-scheme:light}
+#paypal:empty{padding:0;background:none}

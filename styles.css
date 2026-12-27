@@ -380,7 +380,7 @@ p{margin:0 0 1em}
 .prose h3{margin-top:1.6rem}
 .prose ul,.prose ol{padding-left:1.3rem;margin:0 0 1.2rem}
 .prose li p{margin:.2rem 0}
-.prose__img{border-radius:var(--r);margin:1.5rem 0 2rem;aspect-ratio:16/9;object-fit:cover;width:100%}
+.prose__img{border-radius:var(--r);margin:1.5rem 0 2rem;aspect-ratio:16/9;object-fit:cover;width:100%;height:auto}
 .cta-box{margin-top:3rem;background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:var(--r);padding:1.6rem}
 .cta-box h2{margin-top:0}
 .crumbs .sep{opacity:.5}
